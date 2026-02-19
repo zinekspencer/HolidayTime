@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <title>Holiday Countdown</title>
+  <link rel="stylesheet" href="css.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Holiday Countdown</h1>
+
+    <div class="buttons">
+      <button class="btn active" data-code="CZ">🇨🇿 CZ</button>
+      <button class="btn" data-code="US">🇺🇸 US</button>
+      <button class="btn" data-code="DE">🇩🇪 DE</button>
+    </div>
+
+    <h2 id="name">–</h2>
+    <p id="date">–</p>
+
+    <div class="countdown">
+      <div><span id="days">00</span><br>Dny</div>
+      <div><span id="hours">00</span><br>Hodiny</div>
+      <div><span id="minutes">00</span><br>Minuty</div>
+      <div><span id="seconds">00</span><br>Sekundy</div>
+    </div>
+  </div>
+
+  <script src="js.js"></script>
+</body>
+</html>
